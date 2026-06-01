@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ClickHouseStarter.Api/ClickHouseStarter.Api.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Seeder/Seeder.csproj" />
+  </Folder>
+</Solution>
